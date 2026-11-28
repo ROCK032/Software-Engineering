@@ -1,0 +1,42 @@
+Assignment 06 / Browser evidence, 28 November 2026
+
+The screenshot URLs use the project owner's ChatGPT account.
+Use the standalone React demo and Appsmith export for independent reproduction.
+The PNG files in this folder are the Practice 13 baselines.
+
+Appsmith T1, 12:00 + 30
+https://chatgpt.com/library?file_id=libfile_ed3046d4645c8191b6f39450eff5fdee&account_id=personal
+
+Appsmith T2, 10:30 + 30
+https://chatgpt.com/library?file_id=libfile_f6685e2ce29c8191bf8439813b0a3856&account_id=personal
+
+Appsmith T3, 11:00 + 30
+https://chatgpt.com/library?file_id=libfile_71f648f97b448191aeac7a6ef5f838f8&account_id=personal
+
+Appsmith T4, 09:00 + 30
+https://chatgpt.com/library?file_id=libfile_5954dcf0d3f081919db00a7bcde0b4cf&account_id=personal
+
+Appsmith T5, 12:00 + 0
+https://chatgpt.com/library?file_id=libfile_6097aeacadc88191bc4cb4398d8f3a39&account_id=personal
+
+Appsmith T6, 12:00 + 121
+https://chatgpt.com/library?file_id=libfile_0bdae514fa8c81919dfe88929853e83c&account_id=personal
+
+Appsmith T7, 23:30 + 30
+https://chatgpt.com/library?file_id=libfile_9913738c7c3081918d932b33c6972918&account_id=personal
+
+Appsmith T8, 23:30 + 31
+https://chatgpt.com/library?file_id=libfile_ad1f3c8b821081919110dda3fe782892&account_id=personal
+
+React T2, 10:30 + 30
+https://chatgpt.com/library?file_id=libfile_c3398b5057a08191a3f49a681c2169a0&account_id=personal
+
+React T3, 11:00 + 30
+https://chatgpt.com/library?file_id=libfile_67a49067923481919fa4e6c35e3fa9c1&account_id=personal
+
+React review check, 3e1 rejected
+https://chatgpt.com/library?file_id=libfile_c9edf075d1448191b86844c141c70edd&account_id=personal
+
+React review check, 30 accepted
+https://chatgpt.com/library?file_id=libfile_475e6c7f2744819184795ee578bb38e7&account_id=personal
+
